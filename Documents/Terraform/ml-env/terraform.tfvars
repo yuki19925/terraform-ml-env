@@ -1,0 +1,5 @@
+aws_region          = "ap-northeast-1"
+vpc_cidr            = "10.0.0.0/16"
+subnet_cidr         = "10.0.1.0/24"
+s3_bucket_name      = "ml-datalake-lintingyi-2025-v2"
+ec2_instance_type   = "t3.micro"
